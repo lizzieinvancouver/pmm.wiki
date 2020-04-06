@@ -7,4 +7,10 @@
 * This seems weird but [here it is (check out 'repeated measures' part)](https://cran.r-project.org/web/packages/brms/vignettes/brms_phylogenetics.html)
 * We want to know if (and if so, when) we should do this. 
 
+## Our problem is ...
+* What does within-group centering do when you have data from experiments (like OSPREE)
+* Should we do it on OSPREE data?
+* If not, when should we do within-group centering?
+* If not, how should we code our models with phylogeny?
+
 
