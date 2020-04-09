@@ -1,6 +1,6 @@
 ## First, a few general pieces of info
 ### We need to use phylogenies in the lab
-* We are community ecologists and so we work on multiple species, but species are not independent so we need to consider that in our models. [Want to know more about phylogenies, check out [chapter 1 here](https://books.google.ca/books/about/Modern_Phylogenetic_Comparative_Methods.html?id=s-YkBAAAQBAJ), you might also review Chapter 11 if you can get the book, it's online through UBC Library.] A good way to do that is by adding a phylogeny to your model.
+* We are community ecologists and so we work on multiple species, but species are not independent so we need to consider that in our models. (Want to know more about phylogenies, check out [chapter 1 here](https://books.google.ca/books/about/Modern_Phylogenetic_Comparative_Methods.html?id=s-YkBAAAQBAJ), you might also review Chapter 11 if you can get the book, it's online through UBC Library.) A good way to do that is by adding a phylogeny to your model.
 ### Fitting phylogenies in Stan seems hard
 * So we often ask brms to do it.
 ### BRMS wants us to within-group center our data
