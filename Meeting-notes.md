@@ -5,5 +5,6 @@
 - Update the runs using set.seed or such -- note that if you set.seed you get the same tree (but each draw is unique, so for us all to use the SAME trees we need to run the code exactly, if I run simd line once and someone runs it twice and takes the second run we'll have different trees)
 - Read up a little on when/why you need cholesky decomposition
 - Do we also need to use the correlation VCV for simulations?
+- Need to check we have stan code with ranef for phylogeny and within-species.
 - Max wants to move into OU models -> Check Will’s code thinks Lizzie
 - Meet with Nacho and Max next, invite anyone who wants to join?
