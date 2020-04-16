@@ -6,5 +6,6 @@
 - Read up a little on when/why you need cholesky decomposition
 - Do we also need to use the correlation VCV for simulations?
 - Need to check we have stan code with ranef for phylogeny and within-species.
+- Max said something about a star phylogeny defaulting too (Max, can you update this?)
 - Max wants to move into OU models -> Check Will’s code thinks Lizzie
 - Meet with Nacho and Max next, invite anyone who wants to join?
