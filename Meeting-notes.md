@@ -1,3 +1,11 @@
+## 21 April 2020 at 9am PDT
+
+Aims:
+- When should within-group centering matter
+- corr=TRUE, do we need it? Pearse code doesn't have it. Should we develop sims to check?
+- How to write Stan code for the correct mixed model
+- Define questions we want simulations to answer
+
 ## 15 April 2020 -- lab meeting
 
 - We should rescale our VCV (corr=TRUE) so it a correlation (diagonals to be 1); brms doesn’t do this explicitly because their input tree has a depth of 1 already.
