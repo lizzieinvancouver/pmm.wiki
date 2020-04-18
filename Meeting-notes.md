@@ -1,10 +1,10 @@
 ## 21 April 2020 at 9am PDT
 
 Aims:
-- When should within-group centering matter
-- corr=TRUE, do we need it? Pearse code doesn't have it. Should we develop sims to check?
-- How to write Stan code for the correct mixed model
+- Answer when should within-group centering matter (and why)?
+- corr=TRUE, do we need it? Pearse code doesn't have it. Should we develop sims to check? Or just add it (if so, where)?
 - Define questions we want simulations to answer
+- Maybe: How to write Stan code for the correct mixed model
 
 ## 15 April 2020 -- lab meeting
 
