@@ -5,7 +5,7 @@ Discussed:
 - When should within-group centering matter (and why)? We're still not sure; it's clearly said in the book chapter leading to the BRMS vignette but really nowhere else. We need some examples of where it matters. 
 - corr=TRUE, do we need it? Pearse code doesn't have it. But it's stated pretty clearly in the book chapter that you should, and it makes sense that you would if partitioning variance out of 1. See below on sims.
 - Did not get to: How to write Stan code for the correct mixed model, but discussed that it seems to make the most sense to have a multinormal with phylogeny as the random effect for species, then next within-species effects under that (hmm, but individual is not usually in the model, so this could be non-identifiable)
-- We also discussed how to create simulated data where lambda is known; one way is to scale the tree. We think the code we have may also do it (since you can calculate heritability from the initial parameters used to build  the simulated data), we should check!
+- We also discussed how to create simulated data where lambda is known; one way is to scale the tree. We think the code we have may also do it (since you can calculate heritability from the initial parameters used to build  the simulated data), we should check! One way to check is to add PGLS with adjusted lambda to the output code. 
 - Max pointed out it would be fantastic if we could develop Stan code where we ask Stan to figure out which model fits best -- somewhere between Brownian (linear transform) to OU (exponential transform). 
 
 Next steps: 
