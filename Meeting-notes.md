@@ -1,3 +1,12 @@
+## 21 April 2020 (later)
+Dan and Lizzie
+
+When does within-group centering matter?
+* Trying to do it with both binary and continuous predictors (so then pollination syndrome, which is 0/1, gets predicted a lot)
+* Some bias in x across species, *and* non-linearity in the response (y)
+* Slopes within species is opposite direction to slope between species
+* Simulations done in the van der Pol include examples
+
 ## 21 April 2020 at 9am PDT
 Subgroup of Max, Nacho, Jonathan and Lizzie
 
