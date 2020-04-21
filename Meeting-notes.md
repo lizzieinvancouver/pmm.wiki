@@ -1,4 +1,5 @@
 ## 21 April 2020 at 9am PDT
+Subgroup of Max, Nacho, Jonathan and Lizzie
 
 Discussed:
 - When should within-group centering matter (and why)? We're still not sure; it's clearly said in the book chapter leading to the BRMS vignette but really nowhere else. We need some examples of where it matters. 
