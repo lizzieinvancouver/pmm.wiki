@@ -15,35 +15,35 @@ Next steps:
 
 - Max has sent the book chapter to Lizzie and Nacho (and Lizzie added it to repo to use for non-commercial purposes)
 - Cholesky decomposition is used for building non-centered Gaussian Processes (a good outline is offered in Statistical Rethinking 2nd Ed). This might be important when trying to speed up phylogenetic models. Also, note that the cholesky is called in Simon Joly's simulation code when adding the phylogenetic effect and when adding the within-species effect:
-   ` # Parameters
-    n.sp <- nspecies*nindividuals # number of samples
-    P <- inter.mat # phylogenetic correlation matrix
-    C <- intra.mat # infraspecific correlation matrix
-    # Random deviates from the normal distribution for the different effects:
-    u <- rnorm(n=n.sp,mean=10) 
-    v <- rnorm(n=nspecies,mean=0) 
-    w <- rnorm(n=n.sp,mean=0) 
-    z <- rnorm(n=n.sp,mean=0) 
+
+`n.sp <- nspecies*nindividuals # number of samples`
+`P <- inter.mat # phylogenetic correlation matrix`
+`C <- intra.mat # infraspecific correlation matrix`
+`# Random deviates from the normal distribution for the different effects:`
+`u <- rnorm(n=n.sp,mean=10) `
+`v <- rnorm(n=nspecies,mean=0) `
+`w <- rnorm(n=n.sp,mean=0) `
+`z <- rnorm(n=n.sp,mean=0) `
     
-    # Get values for x (not phylogenetically correlated)
-    x <- matrix((sqrt(sigma.sq.x) * u), ncol=1)
-    rownames(x) <- mat.names
+`# Get values for x (not phylogenetically correlated)`
+`x <- matrix((sqrt(sigma.sq.x) * u), ncol=1)`
+`rownames(x) <- mat.names`
     
-    # Phylogenetic random effect
-    p <- t(chol(P*sigma.sq.p)) %*% v
-    # Expand for all individuals within species
-    p <- matrix(rep(p[,1],times=rep(nindividuals,nspecies)),ncol=1)
-    rownames(p) <- mat.names
-    
-    # Intraspecific random effect
-    c <- t(chol(C*sigma.sq.c)) %*% w
-    
-    # residual error (not phylogenetically correlated)
-    e <- matrix((sqrt(sigma.sq.e) * z), ncol=1)
-    rownames(e) <- rownames(mat.names)
-    
-    # Calculate response variable
-    y <- x %*% B + p + c + e`
+`# Phylogenetic random effect`
+`p <- t(chol(P*sigma.sq.p)) %*% v`
+`# Expand for all individuals within species`
+`p <- matrix(rep(p[,1],times=rep(nindividuals,nspecies)),ncol=1)`
+`rownames(p) <- mat.names`
+
+`# Intraspecific random effect`
+`c <- t(chol(C*sigma.sq.c)) %*% w`
+
+`# residual error (not phylogenetically correlated)`
+ `e <- matrix((sqrt(sigma.sq.e) * z), ncol=1)`
+`rownames(e) <- rownames(mat.names)`
+ 
+`# Calculate response variable`
+`y <- x %*% B + p + c + e`
 
 - I'm not sure if you need to use the correlation for simulations, but if you are trying to get back your original simulated parameters, including H2, perhaps you should?
 
