@@ -11,3 +11,4 @@ What's in the refs folder:
 
 More bibliography:
 * 2020 Proc-B paper using program INLA to fit a PMM with a spatial mesh (I think I have this correct says Lizzie): [Spatiophylogenetic modelling of extinction risk reveals evolutionary distinctiveness and brief flowering period as threats in a hotspot plant genus](https://doi.org/10.1098/rspb.2019.2817) and see the [supp materials which are most useful](https://doi.org/10.6084/m9.figshare.c.4941540)
+* [A back and forth on Andrew's blog](https://statmodeling.stat.columbia.edu/2016/02/14/hierarchical-models-for-phylogeny-heres-what-everyones-talking-about/) including Simone Blomberg confirming it's all a GP. 
