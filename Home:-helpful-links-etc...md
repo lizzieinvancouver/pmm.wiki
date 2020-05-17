@@ -8,5 +8,6 @@ What's in the refs folder:
 * [Housworth et al. gives a longer overview of PMM](https://github.com/lizzieinvancouver/pmm/blob/master/refs/Housworth_etal_2004.pdf) and -- useful to our purposes -- explains how h^2 compares to lambda
 * [Here's the book chapters that the BRMS vignette followed](https://github.com/lizzieinvancouver/pmm/blob/master/refs/312581_1_En_11_Chapter_OnlinePDF.pdf)
 * [Here's the reference for within-group centering](https://github.com/lizzieinvancouver/pmm/blob/master/refs/vanderpol_2009.pdf) and here's more about it [by Bafumi and Gelman](https://github.com/lizzieinvancouver/pmm/blob/master/refs/Bafumi_%26%20_Gelman_2006withinsubjectcentering.pdf)
+
 More bibliography:
 * 2020 Proc-B paper using program INLA to fit a PMM with a spatial mesh (I think I have this correct says Lizzie): [Spatiophylogenetic modelling of extinction risk reveals evolutionary distinctiveness and brief flowering period as threats in a hotspot plant genus](https://doi.org/10.1098/rspb.2019.2817) and see the [supp materials which are most useful](https://doi.org/10.6084/m9.figshare.c.4941540)
